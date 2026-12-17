@@ -3,7 +3,7 @@
 Landing + menú digital con carrito, pedido por **WhatsApp** y **panel administrativo completo** (pedidos, POS, menú, inventario, impresoras, estadísticas). El sitio sigue siendo estático para el visitante, pero detrás hay una **API Node + Express + PostgreSQL** que alimenta el menú y registra cada pedido.
 
 - 🍗 Alitas que vuelan, 🍔 Burgers que te transportan — Socopó, Barinas.
-- Pedido directo por WhatsApp a `+58 412-5284595`.
+- Pedido directo por WhatsApp a `+58 422-0459747`.
 - Panel admin en `/admin` (login con usuario/contraseña).
 
 ## Arquitectura
